@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch Laravel Server",
+      "type": "php",
+      "request": "launch",
+      "program": "artisan",
+      "args": ["serve", "--host=127.0.0.1", "--port=8000"],
+      "cwd": "${workspaceFolder}",
+      "port": 9003
+    }
+  ]
+}

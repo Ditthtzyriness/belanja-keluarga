@@ -1,0 +1,15 @@
+{
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+  "editor.formatOnSave": true,
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/bootstrap/cache": true,
+    "**/storage/framework": true,
+    "**/vendor": true
+  },
+  "php.validate.executablePath": "php"
+}

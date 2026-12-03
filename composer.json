@@ -1,0 +1,28 @@
+{
+  "name": "ditthtzyriness/belanja-keluarga",
+  "type": "project",
+  "description": "Laravel web application for household grocery lists, monthly category budgets, and purchase tracking.",
+  "keywords": ["laravel", "php", "budget-tracker", "household", "grocery-list"],
+  "license": "MIT",
+  "require": {
+    "php": "^8.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "Database\\Factories\\": "database/factories/",
+      "Database\\Seeders\\": "database/seeders/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
